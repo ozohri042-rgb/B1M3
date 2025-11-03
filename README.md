@@ -33,7 +33,9 @@ Si le stock devient négatif, un message d’erreur est affiché et la simulatio
 Question 3 — Algorithme ( Pseudo-code )
 Variables :
 le stock initial, le seuil d’alerte, nombre de jours à simuler, produits reçus, produits vendus, le stock actuel, jour : entier
+
 ERREUR, ATTENTION : chaînes de caractères
+
 simulationEnCours : booléen
 
 Début :
